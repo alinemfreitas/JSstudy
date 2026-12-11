@@ -1,0 +1,36 @@
+<html>
+    <body>
+        <title> CALCULADORA </title>
+        
+        <script>
+            var numero1 = prompt('Digite o primeiro numero para o calculo: ')
+            var operador = prompt('Digite o operador para o calculo: ')
+            var numero2 = prompt('Digite o segundo numero para o calculo: ')
+            
+            if (operador == '+') {
+                var resultado = parseFloat(numero1) + parseFloat(numero2);
+                alert('O resultado da soma é: ' + resultado);
+            } else if (operador == '-') {
+                var resultado = parseFloat(numero1) - parseFloat(numero2);
+                alert('O resultado da subtração é: ' + resultado);
+            } else if (operador == '*') {
+                var resultado = parseFloat(numero1) * parseFloat(numero2);
+                alert('O resultado da multiplicação é: ' + resultado);
+            } else if (operador == '/') {
+                var resultado = parseFloat(numero1) / parseFloat(numero2);
+                alert('O resultado da divisão é: ' + resultado);
+            } else {
+                alert('Operador inválido!');
+            }
+
+
+
+
+        </script>
+
+
+    </body>
+
+
+
+</html>
